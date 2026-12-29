@@ -1,0 +1,4 @@
+interface:
+  display_name: "Shopee 全球商品上架"
+  short_description: "校验已批准英文套图并上传创建全球商品及完成回读验收"
+  default_prompt: "使用 $shopee-global-product-uploader 预检已批准套图并预览 Shopee Global Product。"

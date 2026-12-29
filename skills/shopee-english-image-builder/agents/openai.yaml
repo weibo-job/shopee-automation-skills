@@ -1,0 +1,4 @@
+interface:
+  display_name: "Shopee 英文套图"
+  short_description: "根据采集素材生成并审核完整英文主图、详情图和SKU图"
+  default_prompt: "使用 $shopee-english-image-builder 为已采集商品制作并审核英文套图。"

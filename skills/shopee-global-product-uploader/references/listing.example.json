@@ -1,0 +1,12 @@
+{
+  "merchant_id": 101,
+  "category_id": 202,
+  "brand": {"brand_id": 0},
+  "attribute_list": [],
+  "condition": "NEW",
+  "location_id": "TEST",
+  "category_evidence":"TEST_ONLY",
+  "currency_evidence":"TEST_ONLY",
+  "pricing":{"currency":"MYR","cny_per_unit":"1.76","fees":"0.30","margin":"0.25","discount":"0.5","freight_per_10g":"0.15"},
+  "weights":[{"source_order":1,"grams":125,"evidence":"TEST_ONLY"},{"source_order":2,"grams":125,"evidence":"TEST_ONLY"}]
+}

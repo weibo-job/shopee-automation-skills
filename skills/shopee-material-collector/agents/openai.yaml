@@ -1,0 +1,4 @@
+interface:
+  display_name: "Shopee 素材采集"
+  short_description: "采集拼多多商品原图、SKU价格库存并生成英文上架文案"
+  default_prompt: "使用 $shopee-material-collector 从拼多多链接采集并整理商品素材。"
